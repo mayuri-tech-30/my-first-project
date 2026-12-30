@@ -9,7 +9,6 @@ Hi, I'm Mayuri 👋
 - Python
 - HTML & CSS
 - JavaScript
-- DSA
 
 🚀 Interested in Software Development and Technology.
 
